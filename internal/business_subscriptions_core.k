@@ -1,4 +1,4 @@
-namespace core;
+namespace business_subscriptions_core;
 
 import std;
 

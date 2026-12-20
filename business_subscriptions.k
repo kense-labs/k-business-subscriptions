@@ -1,7 +1,7 @@
 namespace business_subscriptions;
 
 import std;
-import .internal.core;
+import .internal.business_subscriptions_core;
 
 struct Subscription {
     active:         bool = true,
@@ -29,7 +29,7 @@ fn next_period(sub: Subscription&, cycle_seq: i64) -> PeriodPlan {
     if !sub.active {
         return PeriodPlan { ok: false, rc: 1, .. };
     }
-    let days = core::cadence_days(sub.cadence);
+    let days = business_subscriptions_core::cadence_days(sub.cadence);
     if days == 0 {
         return PeriodPlan { ok: false, rc: 2, .. };
     }
