@@ -1,0 +1,8 @@
+{
+  "scope": "订阅计费周期推进计划器，支持月/季/年周期步长推进与续订序号幂等校验，避免重放续订跳过多期。",
+  "domain": "订阅周期类型、取消态与续订序号重放共 16 组订阅周期验证。",
+  "mutant": [
+    "    if cycle_seq != sub.cycle_seq + 1 {",
+    "    if cycle_seq <= sub.cycle_seq {"
+  ]
+}
