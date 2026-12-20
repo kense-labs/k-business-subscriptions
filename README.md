@@ -1,6 +1,6 @@
 # k-business-subscriptions
 
-K1889 · 订阅周期计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1889 · 订阅周期计划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 订阅计费周期推进计划器，支持月/季/年周期步长推进与续订序号幂等校验，避免重放续订跳过多期。
 
@@ -11,7 +11,7 @@ K1889 · 订阅周期计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_subscriptions;`：
 
 ```sh
-k add kense-labs/k-business-subscriptions --version "^0.1.0"
+k add kense-labs/k-business-subscriptions --version "^0.1.1"
 k lock
 k audit
 ```
