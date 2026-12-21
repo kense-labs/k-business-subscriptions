@@ -18,14 +18,14 @@ struct PeriodPlan {
     cycle_seq: i64  = 0,
 }
 
-fn subscriptions_diagnostic(rc: i64) -> const u8[:] {
+inline fn subscriptions_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "subscription_not_active"; }
     if rc == 2 { return "unsupported_billing_cadence"; }
     return "out_of_order_or_replayed_cycle";
 }
 
-fn next_period(sub: Subscription&, cycle_seq: i64) -> PeriodPlan {
+inline fn next_period(sub: Subscription&, cycle_seq: i64) -> PeriodPlan {
     if !sub.active {
         return PeriodPlan { ok: false, rc: 1, .. };
     }
